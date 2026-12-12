@@ -2,50 +2,50 @@
 
 ## 4H
 
-Candle open UTC: 2026-12-11T04:00:00+00:00
-Candle close UTC: 2026-12-11T08:00:00+00:00
-Low: 46,205.400
-High: 47,025.600
-Range: 820.200
-One Third: 273.400
-Level 1: 46,478.800
-Level 2 / Middle: 46,752.200
-Level 3 / High Average: 47,025.600
+Candle open UTC: 2026-12-11T20:00:00+00:00
+Candle close UTC: 2026-12-12T00:00:00+00:00
+Low: 46,400.000
+High: 47,000.000
+Range: 600.000
+One Third: 200.000
+Level 1: 46,600.000
+Level 2 / Middle: 46,800.000
+Level 3 / High Average: 47,000.000
 
 ## 1D
 
-Candle open UTC: 2026-12-10T00:00:00+00:00
-Candle close UTC: 2026-12-11T00:00:00+00:00
-Low: 46,686.000
-High: 50,435.800
-Range: 3,749.800
-One Third: 1,249.933
-Level 1: 47,935.933
-Level 2 / Middle: 49,185.867
-Level 3 / High Average: 50,435.800
+Candle open UTC: 2026-12-11T00:00:00+00:00
+Candle close UTC: 2026-12-12T00:00:00+00:00
+Low: 45,650.000
+High: 47,472.800
+Range: 1,822.800
+One Third: 607.600
+Level 1: 46,257.600
+Level 2 / Middle: 46,865.200
+Level 3 / High Average: 47,472.800
 
 ## 1H
 
-Candle open UTC: 2026-12-11T09:00:00+00:00
-Candle close UTC: 2026-12-11T10:00:00+00:00
-Low: 46,400.000
-High: 46,899.300
-Range: 499.300
-One Third: 166.433
-Level 1: 46,566.433
-Level 2 / Middle: 46,732.867
-Level 3 / High Average: 46,899.300
+Candle open UTC: 2026-12-12T02:00:00+00:00
+Candle close UTC: 2026-12-12T03:00:00+00:00
+Low: 47,357.100
+High: 47,618.900
+Range: 261.800
+One Third: 87.267
+Level 1: 47,444.367
+Level 2 / Middle: 47,531.633
+Level 3 / High Average: 47,618.900
 
 ## 15M
 
-Candle open UTC: 2026-12-11T10:00:00+00:00
-Candle close UTC: 2026-12-11T10:15:00+00:00
-Low: 46,822.500
-High: 47,099.000
-Range: 276.500
-One Third: 92.167
-Level 1: 46,914.667
-Level 2 / Middle: 47,006.833
-Level 3 / High Average: 47,099.000
+Candle open UTC: 2026-12-12T03:15:00+00:00
+Candle close UTC: 2026-12-12T03:30:00+00:00
+Low: 47,388.300
+High: 47,475.800
+Range: 87.500
+One Third: 29.167
+Level 1: 47,417.467
+Level 2 / Middle: 47,446.633
+Level 3 / High Average: 47,475.800
 
-Updated UTC: 2026-12-11T10:27:16.681786+00:00
+Updated UTC: 2026-12-12T03:39:51.515747+00:00
