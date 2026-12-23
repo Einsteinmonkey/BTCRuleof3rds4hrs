@@ -2,50 +2,50 @@
 
 ## 4H
 
-Candle open UTC: 2026-12-22T16:00:00+00:00
-Candle close UTC: 2026-12-22T20:00:00+00:00
-Low: 44,950.500
-High: 45,660.300
-Range: 709.800
-One Third: 236.600
-Level 1: 45,187.100
-Level 2 / Middle: 45,423.700
-Level 3 / High Average: 45,660.300
+Candle open UTC: 2026-12-22T20:00:00+00:00
+Candle close UTC: 2026-12-23T00:00:00+00:00
+Low: 45,423.600
+High: 49,599.900
+Range: 4,176.300
+One Third: 1,392.100
+Level 1: 46,815.700
+Level 2 / Middle: 48,207.800
+Level 3 / High Average: 49,599.900
 
 ## 1D
 
-Candle open UTC: 2026-12-21T00:00:00+00:00
-Candle close UTC: 2026-12-22T00:00:00+00:00
-Low: 44,464.200
-High: 46,474.600
-Range: 2,010.400
-One Third: 670.133
-Level 1: 45,134.333
-Level 2 / Middle: 45,804.467
-Level 3 / High Average: 46,474.600
+Candle open UTC: 2026-12-22T00:00:00+00:00
+Candle close UTC: 2026-12-23T00:00:00+00:00
+Low: 44,636.300
+High: 49,599.900
+Range: 4,963.600
+One Third: 1,654.533
+Level 1: 46,290.833
+Level 2 / Middle: 47,945.367
+Level 3 / High Average: 49,599.900
 
 ## 1H
 
-Candle open UTC: 2026-12-22T21:00:00+00:00
-Candle close UTC: 2026-12-22T22:00:00+00:00
-Low: 46,868.400
-High: 48,243.300
-Range: 1,374.900
-One Third: 458.300
-Level 1: 47,326.700
-Level 2 / Middle: 47,785.000
-Level 3 / High Average: 48,243.300
+Candle open UTC: 2026-12-23T01:00:00+00:00
+Candle close UTC: 2026-12-23T02:00:00+00:00
+Low: 47,088.000
+High: 47,627.200
+Range: 539.200
+One Third: 179.733
+Level 1: 47,267.733
+Level 2 / Middle: 47,447.467
+Level 3 / High Average: 47,627.200
 
 ## 15M
 
-Candle open UTC: 2026-12-22T22:15:00+00:00
-Candle close UTC: 2026-12-22T22:30:00+00:00
-Low: 48,543.800
-High: 49,599.900
-Range: 1,056.100
-One Third: 352.033
-Level 1: 48,895.833
-Level 2 / Middle: 49,247.867
-Level 3 / High Average: 49,599.900
+Candle open UTC: 2026-12-23T02:30:00+00:00
+Candle close UTC: 2026-12-23T02:45:00+00:00
+Low: 46,700.000
+High: 47,062.600
+Range: 362.600
+One Third: 120.867
+Level 1: 46,820.867
+Level 2 / Middle: 46,941.733
+Level 3 / High Average: 47,062.600
 
-Updated UTC: 2026-12-22T22:30:53.518334+00:00
+Updated UTC: 2026-12-23T02:51:47.330476+00:00
