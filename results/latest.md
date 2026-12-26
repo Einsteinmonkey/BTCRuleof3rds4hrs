@@ -2,15 +2,15 @@
 
 ## 4H
 
-Candle open UTC: 2026-12-26T12:00:00+00:00
-Candle close UTC: 2026-12-26T16:00:00+00:00
-Low: 49,193.900
-High: 49,561.500
-Range: 367.600
-One Third: 122.533
-Level 1: 49,316.433
-Level 2 / Middle: 49,438.967
-Level 3 / High Average: 49,561.500
+Candle open UTC: 2026-12-26T16:00:00+00:00
+Candle close UTC: 2026-12-26T20:00:00+00:00
+Low: 49,268.300
+High: 49,745.100
+Range: 476.800
+One Third: 158.933
+Level 1: 49,427.233
+Level 2 / Middle: 49,586.167
+Level 3 / High Average: 49,745.100
 
 ## 1D
 
@@ -26,26 +26,26 @@ Level 3 / High Average: 50,710.400
 
 ## 1H
 
-Candle open UTC: 2026-12-26T18:00:00+00:00
-Candle close UTC: 2026-12-26T19:00:00+00:00
-Low: 49,391.400
-High: 49,745.100
-Range: 353.700
-One Third: 117.900
-Level 1: 49,509.300
-Level 2 / Middle: 49,627.200
-Level 3 / High Average: 49,745.100
+Candle open UTC: 2026-12-26T21:00:00+00:00
+Candle close UTC: 2026-12-26T22:00:00+00:00
+Low: 49,129.400
+High: 49,453.100
+Range: 323.700
+One Third: 107.900
+Level 1: 49,237.300
+Level 2 / Middle: 49,345.200
+Level 3 / High Average: 49,453.100
 
 ## 15M
 
-Candle open UTC: 2026-12-26T19:00:00+00:00
-Candle close UTC: 2026-12-26T19:15:00+00:00
-Low: 49,389.100
-High: 49,631.100
-Range: 242.000
-One Third: 80.667
-Level 1: 49,469.767
-Level 2 / Middle: 49,550.433
-Level 3 / High Average: 49,631.100
+Candle open UTC: 2026-12-26T22:30:00+00:00
+Candle close UTC: 2026-12-26T22:45:00+00:00
+Low: 49,019.700
+High: 49,194.700
+Range: 175.000
+One Third: 58.333
+Level 1: 49,078.033
+Level 2 / Middle: 49,136.367
+Level 3 / High Average: 49,194.700
 
-Updated UTC: 2026-12-26T19:22:17.352716+00:00
+Updated UTC: 2026-12-26T22:59:23.172282+00:00
