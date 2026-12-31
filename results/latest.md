@@ -2,50 +2,50 @@
 
 ## 4H
 
-Candle open UTC: 2026-12-30T16:00:00+00:00
-Candle close UTC: 2026-12-30T20:00:00+00:00
-Low: 48,190.600
-High: 48,959.800
-Range: 769.200
-One Third: 256.400
-Level 1: 48,447.000
-Level 2 / Middle: 48,703.400
-Level 3 / High Average: 48,959.800
+Candle open UTC: 2026-12-31T00:00:00+00:00
+Candle close UTC: 2026-12-31T04:00:00+00:00
+Low: 49,949.400
+High: 51,725.600
+Range: 1,776.200
+One Third: 592.067
+Level 1: 50,541.467
+Level 2 / Middle: 51,133.533
+Level 3 / High Average: 51,725.600
 
 ## 1D
 
-Candle open UTC: 2026-12-29T00:00:00+00:00
-Candle close UTC: 2026-12-30T00:00:00+00:00
-Low: 47,739.200
-High: 49,318.700
-Range: 1,579.500
-One Third: 526.500
-Level 1: 48,265.700
-Level 2 / Middle: 48,792.200
-Level 3 / High Average: 49,318.700
+Candle open UTC: 2026-12-30T00:00:00+00:00
+Candle close UTC: 2026-12-31T00:00:00+00:00
+Low: 47,705.100
+High: 50,180.000
+Range: 2,474.900
+One Third: 824.967
+Level 1: 48,530.067
+Level 2 / Middle: 49,355.033
+Level 3 / High Average: 50,180.000
 
 ## 1H
 
-Candle open UTC: 2026-12-30T22:00:00+00:00
-Candle close UTC: 2026-12-30T23:00:00+00:00
-Low: 48,804.300
-High: 50,000.000
-Range: 1,195.700
-One Third: 398.567
-Level 1: 49,202.867
-Level 2 / Middle: 49,601.433
-Level 3 / High Average: 50,000.000
+Candle open UTC: 2026-12-31T05:00:00+00:00
+Candle close UTC: 2026-12-31T06:00:00+00:00
+Low: 51,130.100
+High: 51,471.000
+Range: 340.900
+One Third: 113.633
+Level 1: 51,243.733
+Level 2 / Middle: 51,357.367
+Level 3 / High Average: 51,471.000
 
 ## 15M
 
-Candle open UTC: 2026-12-30T23:30:00+00:00
-Candle close UTC: 2026-12-30T23:45:00+00:00
-Low: 49,734.500
-High: 50,180.000
-Range: 445.500
-One Third: 148.500
-Level 1: 49,883.000
-Level 2 / Middle: 50,031.500
-Level 3 / High Average: 50,180.000
+Candle open UTC: 2026-12-31T05:45:00+00:00
+Candle close UTC: 2026-12-31T06:00:00+00:00
+Low: 51,198.300
+High: 51,471.000
+Range: 272.700
+One Third: 90.900
+Level 1: 51,289.200
+Level 2 / Middle: 51,380.100
+Level 3 / High Average: 51,471.000
 
-Updated UTC: 2026-12-30T23:58:44.561627+00:00
+Updated UTC: 2026-12-31T06:01:23.803701+00:00
